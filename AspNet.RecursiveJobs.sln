@@ -1,0 +1,46 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.RecursiveJobs", "AspNet.RecursiveJobs\AspNet.RecursiveJobs.csproj", "{A49F8326-55BE-43CA-9CC8-21D6F3B65E3B}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.QuartzJobs", "AspNet.QuartzJobs\AspNet.QuartzJobs.csproj", "{F399BC5E-C5C0-461A-9962-2EE7CA6C217E}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.HangfireJobs", "AspNet.HangfireJobs\AspNet.HangfireJobs.csproj", "{B4D9E9F1-7C8A-4D2B-9A3C-5F6E7A8B9C0D}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.QueuedTasks", "AspNet.QueuedTasks\AspNet.QueuedTasks.csproj", "{5C4BFB44-9684-40DB-9B75-C3132EEC7102}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.ScalableQueuedTasks", "AspNet.ScalableQueuedTasks\AspNet.ScalableQueuedTasks.csproj", "{6A25E300-9037-4D9E-A6AA-354415D81876}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "AspNet.RedisQueuedTasks", "AspNet.RedisQueuedTasks\AspNet.RedisQueuedTasks.csproj", "{993C662C-685B-4970-A300-673B9510D183}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A49F8326-55BE-43CA-9CC8-21D6F3B65E3B}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A49F8326-55BE-43CA-9CC8-21D6F3B65E3B}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A49F8326-55BE-43CA-9CC8-21D6F3B65E3B}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A49F8326-55BE-43CA-9CC8-21D6F3B65E3B}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F399BC5E-C5C0-461A-9962-2EE7CA6C217E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F399BC5E-C5C0-461A-9962-2EE7CA6C217E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F399BC5E-C5C0-461A-9962-2EE7CA6C217E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F399BC5E-C5C0-461A-9962-2EE7CA6C217E}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B4D9E9F1-7C8A-4D2B-9A3C-5F6E7A8B9C0D}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B4D9E9F1-7C8A-4D2B-9A3C-5F6E7A8B9C0D}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B4D9E9F1-7C8A-4D2B-9A3C-5F6E7A8B9C0D}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B4D9E9F1-7C8A-4D2B-9A3C-5F6E7A8B9C0D}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5C4BFB44-9684-40DB-9B75-C3132EEC7102}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5C4BFB44-9684-40DB-9B75-C3132EEC7102}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5C4BFB44-9684-40DB-9B75-C3132EEC7102}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5C4BFB44-9684-40DB-9B75-C3132EEC7102}.Release|Any CPU.Build.0 = Release|Any CPU
+		{6A25E300-9037-4D9E-A6AA-354415D81876}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6A25E300-9037-4D9E-A6AA-354415D81876}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6A25E300-9037-4D9E-A6AA-354415D81876}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6A25E300-9037-4D9E-A6AA-354415D81876}.Release|Any CPU.Build.0 = Release|Any CPU
+		{993C662C-685B-4970-A300-673B9510D183}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{993C662C-685B-4970-A300-673B9510D183}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{993C662C-685B-4970-A300-673B9510D183}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{993C662C-685B-4970-A300-673B9510D183}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal
